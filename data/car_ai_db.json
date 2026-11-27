@@ -1,0 +1,862 @@
+{
+  "catalog": [
+    {
+      "id": "mb-w213",
+      "brand": "Mercedes-Benz",
+      "manufacturer": "Mercedes-Benz Group AG",
+      "model": "E-Class",
+      "generation": "W213",
+      "years": "2016–2023",
+      "bodyTypes": [
+        "Sedan",
+        "Estate (S213)",
+        "Coupe (C238)"
+      ],
+      "engines": [
+        "2.0L Turbo I4 (M274/M264)",
+        "3.0L Inline-6 Turbo (M256)",
+        "4.0L BiTurbo V8 (M177)"
+      ],
+      "transmissions": [
+        "9G-TRONIC 9-Speed Automatic"
+      ],
+      "drivetrains": [
+        "RWD",
+        "4MATIC AWD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "Diesel",
+        "Mild-Hybrid / PHEV"
+      ],
+      "faceliftNotes": "Pre-facelift (2016–2019) features dual-eyebrow DRLs and wider upper grille; Facelift (2020–2023) introduces sharper triangular headlights and single-bar Panamericana/trapezoidal grille.",
+      "visualCues": [
+        "Swept-back Multibeam LED headlights with twin or single DRL eyebrows",
+        "Smooth shoulder crease flowing cleanly from front fender to taillight",
+        "Star-in-grille Avantgarde/AMG Line or upright hood star Exclusive grille",
+        "Two-piece horizontal crystal-effect LED taillights on facelift"
+      ],
+      "overview": "Fifth-generation E-Class built on the modular MRA platform, bridging classic executive sedan proportions with dual-screen Widescreen Cockpit architecture.",
+      "imageUrl": "/src/assets/images/hero_car_studio_1795805091110.jpg",
+      "popularityScore": 98
+    },
+    {
+      "id": "mb-w124",
+      "brand": "Mercedes-Benz",
+      "manufacturer": "Daimler-Benz AG",
+      "model": "E-Class",
+      "generation": "W124",
+      "years": "1984–1997",
+      "bodyTypes": [
+        "Sedan",
+        "Estate (S124)",
+        "Coupe (C124)",
+        "Cabriolet (A124)"
+      ],
+      "engines": [
+        "2.0L–2.3L I4 (M102)",
+        "2.8L–3.2L I6 (M104)",
+        "5.0L V8 (M119)",
+        "2.0L–3.0L Diesel (OM601/602/603)"
+      ],
+      "transmissions": [
+        "4-Speed / 5-Speed Automatic",
+        "5-Speed Manual"
+      ],
+      "drivetrains": [
+        "RWD",
+        "4MATIC AWD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "Diesel"
+      ],
+      "faceliftNotes": "Mopf 0 (1984–1989) narrow black side trim; Mopf 1 (1989–1993) Sacco-boards lower cladding; Mopf 2 (1993–1997) integrated body-color grille surround and clear front turn signals.",
+      "visualCues": [
+        "Iconic rectangular fluted glass headlamps with amber or clear corner indicators",
+        "Upright vertical chrome slatted radiator grille with standing hood star",
+        "Signature Bruno Sacco lower body protective cladding panels",
+        "Single-arm panoramic windshield wiper mechanism"
+      ],
+      "overview": "Engineered as one of the most durable executive platforms in automotive history, featuring multi-link rear suspension and unmistakable rectilinear proportions.",
+      "imageUrl": "/src/assets/images/sample_mercedes_w124_1795805091321.jpg",
+      "popularityScore": 95
+    },
+    {
+      "id": "mb-w210",
+      "brand": "Mercedes-Benz",
+      "manufacturer": "DaimlerChrysler AG",
+      "model": "E-Class",
+      "generation": "W210",
+      "years": "1995–2002",
+      "bodyTypes": [
+        "Sedan",
+        "Estate (S210)"
+      ],
+      "engines": [
+        "2.0L–2.3L I4",
+        "2.8L–3.2L V6 (M112)",
+        "4.3L–5.4L V8 (M113)",
+        "2.2L–3.2L CDI Diesel"
+      ],
+      "transmissions": [
+        "5-Speed 5G-TRONIC Automatic",
+        "5-Speed / 6-Speed Manual"
+      ],
+      "drivetrains": [
+        "RWD",
+        "4MATIC AWD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "Diesel"
+      ],
+      "faceliftNotes": "1999 facelift lowered the nose angle, integrated turn signals into side mirrors, and modernized bumper skirts.",
+      "visualCues": [
+        "Signature four-oval \"bug-eye\" twin round headlamps",
+        "Sloped hood leading into a wider trapezoidal chrome grille",
+        "Post-1999 models feature integrated side-mirror indicator repeaters"
+      ],
+      "overview": "Introduced Mercedes-Benz’s iconic quad-oval headlight era, replacing boxy lines with smoother aerodynamic bodywork.",
+      "popularityScore": 84
+    },
+    {
+      "id": "mb-w211",
+      "brand": "Mercedes-Benz",
+      "manufacturer": "Daimler AG",
+      "model": "E-Class",
+      "generation": "W211",
+      "years": "2002–2009",
+      "bodyTypes": [
+        "Sedan",
+        "Estate (S211)"
+      ],
+      "engines": [
+        "1.8L Kompressor I4",
+        "3.0L–3.5L V6 (M272)",
+        "5.0L–6.2L V8 (M113/M156)",
+        "2.2L–3.0L CDI"
+      ],
+      "transmissions": [
+        "5G-TRONIC",
+        "7G-TRONIC 7-Speed Automatic"
+      ],
+      "drivetrains": [
+        "RWD",
+        "4MATIC AWD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "Diesel"
+      ],
+      "faceliftNotes": "2006 facelift added a sharply V-shaped front grille, louvered headlight tops, and arrow-shaped mirror LEDs.",
+      "visualCues": [
+        "Angled elliptical twin headlamps swept cleanly into the fenders",
+        "V-tapered radiator grille on 2006+ facelift models",
+        "Clean fastback C-pillar roofline compared to W210"
+      ],
+      "overview": "Widely praised for balancing timeless sculpted elegance with modern V6/V8 powertrains and Airmatic suspension options.",
+      "popularityScore": 88
+    },
+    {
+      "id": "mb-w212",
+      "brand": "Mercedes-Benz",
+      "manufacturer": "Daimler AG",
+      "model": "E-Class",
+      "generation": "W212",
+      "years": "2009–2016",
+      "bodyTypes": [
+        "Sedan",
+        "Estate (S212)"
+      ],
+      "engines": [
+        "1.8L–2.0L Turbo I4",
+        "3.0L–3.5L V6",
+        "4.7L–5.5L BiTurbo V8"
+      ],
+      "transmissions": [
+        "7G-TRONIC Plus 7-Speed Automatic"
+      ],
+      "drivetrains": [
+        "RWD",
+        "4MATIC AWD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "Diesel",
+        "Hybrid"
+      ],
+      "faceliftNotes": "Pre-facelift (2009–2013) has distinct four angular headlamps and Ponton rear fender flare; Facelift (2013–2016) merges headlights into single sculpted units.",
+      "visualCues": [
+        "Pre-facelift: four crisp geometric rhomboid headlights + hockey-stick bumper DRLs",
+        "Pre-facelift: pronounced rear wheel-arch Ponton haunch crease",
+        "Facelift: single-piece LED headlights with twin internal DRL loops"
+      ],
+      "overview": "Fourth-generation E-Class featuring taut angular bodywork and one of the most dramatic mid-cycle facelifts in Mercedes history.",
+      "popularityScore": 91
+    },
+    {
+      "id": "mb-w214",
+      "brand": "Mercedes-Benz",
+      "manufacturer": "Mercedes-Benz Group AG",
+      "model": "E-Class",
+      "generation": "W214",
+      "years": "2023–Present",
+      "bodyTypes": [
+        "Sedan",
+        "Estate (S214)"
+      ],
+      "engines": [
+        "2.0L Turbo Mild-Hybrid (M254)",
+        "3.0L Inline-6 Mild-Hybrid (M256)",
+        "2.0L PHEV"
+      ],
+      "transmissions": [
+        "9G-TRONIC 9-Speed Automatic"
+      ],
+      "drivetrains": [
+        "RWD",
+        "4MATIC AWD"
+      ],
+      "fuelTypes": [
+        "Mild-Hybrid Petrol",
+        "Mild-Hybrid Diesel",
+        "Plug-in Hybrid"
+      ],
+      "faceliftNotes": "Current generation launch specification.",
+      "visualCues": [
+        "Gloss-black EQ-inspired mask framing the radiator grille",
+        "Wavy lower headlight edge recalling W210/W211 twin-lamp heritage",
+        "Flush-mounted pop-out door handles",
+        "Star-motif internal LED graphics inside the rear taillights"
+      ],
+      "overview": "Latest sixth-generation E-Class pairing classic three-box rear-drive proportions with illuminated grille framing and star-signature lighting.",
+      "popularityScore": 92
+    },
+    {
+      "id": "bmw-g30",
+      "brand": "BMW",
+      "manufacturer": "BMW AG",
+      "model": "5 Series",
+      "generation": "G30",
+      "years": "2016–2023",
+      "bodyTypes": [
+        "Sedan",
+        "Touring (G31)"
+      ],
+      "engines": [
+        "2.0L Turbo I4 (B48)",
+        "3.0L Turbo I6 (B58)",
+        "4.4L Twin-Turbo V8 (N63/S63)"
+      ],
+      "transmissions": [
+        "8-Speed ZF Steptronic Automatic"
+      ],
+      "drivetrains": [
+        "RWD",
+        "xDrive AWD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "Diesel",
+        "Plug-in Hybrid"
+      ],
+      "faceliftNotes": "Pre-LCI (2017–2020) has hexagonal halo DRLs; LCI Facelift (2020–2023) introduces sharper double L-shaped DRLs and wider joined kidney grille.",
+      "visualCues": [
+        "Double kidney grille seamlessly touching headlight inner edges",
+        "Iconic Hofmeister kink at the C-pillar with integrated fender air breather",
+        "Pre-LCI hexagonal angel-eye DRLs vs LCI slim double-L LED blades",
+        "L-shaped wraparound 3D LED taillights"
+      ],
+      "overview": "Seventh-generation 5 Series built on the CLAR carbon/aluminum-intensive architecture, revered for crisp steering balance and B58 inline-six refinement.",
+      "imageUrl": "/src/assets/images/sample_bmw_g30_1795805092035.jpg",
+      "popularityScore": 96
+    },
+    {
+      "id": "bmw-e39",
+      "brand": "BMW",
+      "manufacturer": "BMW AG",
+      "model": "5 Series",
+      "generation": "E39",
+      "years": "1995–2003",
+      "bodyTypes": [
+        "Sedan",
+        "Touring"
+      ],
+      "engines": [
+        "2.0L–3.0L Inline-6 (M52/M54)",
+        "3.5L–4.9L V8 (M62/S62)",
+        "2.5L–3.0L Diesel"
+      ],
+      "transmissions": [
+        "5-Speed / 6-Speed Manual",
+        "5-Speed Steptronic Automatic"
+      ],
+      "drivetrains": [
+        "RWD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "Diesel"
+      ],
+      "faceliftNotes": "2000 LCI introduced the legendary \"Angel Eyes\" corona-ring headlights, rounded fog lights, and body-color rub strips.",
+      "visualCues": [
+        "Compact upright twin kidney grilles integrated into the hood opening",
+        "Glass-covered quad round headlamps (with corona rings on 2001+ LCI)",
+        "Clean balanced three-box silhouette with classic Hofmeister kink"
+      ],
+      "overview": "Benchmark fourth-generation 5 Series widely regarded as one of the finest sports sedans ever engineered.",
+      "popularityScore": 90
+    },
+    {
+      "id": "bmw-e60",
+      "brand": "BMW",
+      "manufacturer": "BMW AG",
+      "model": "5 Series",
+      "generation": "E60",
+      "years": "2003–2010",
+      "bodyTypes": [
+        "Sedan",
+        "Touring (E61)"
+      ],
+      "engines": [
+        "2.0L–3.0L I6 (M54/N52/N54)",
+        "4.0L–4.8L V8 (N62)",
+        "5.0L V10 (S85 M5)"
+      ],
+      "transmissions": [
+        "6-Speed Manual",
+        "6-Speed Automatic",
+        "7-Speed SMG III"
+      ],
+      "drivetrains": [
+        "RWD",
+        "xDrive AWD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "Diesel"
+      ],
+      "faceliftNotes": "2007 LCI added clear LED light-bar rear lamps, revised lower bumper air dam, and redesigned crystal headlight internals.",
+      "visualCues": [
+        "Chris Bangle flame-surfaced body creases",
+        "Swept-back \"eagle-eye\" headlamps with distinctive amber/LED eyebrow strip",
+        "Sharp upswept trunk lid profile"
+      ],
+      "overview": "Bold fifth-generation 5 Series featuring aluminum front chassis construction and the legendary high-revving S85 V10 M5 variant.",
+      "popularityScore": 89
+    },
+    {
+      "id": "bmw-f10",
+      "brand": "BMW",
+      "manufacturer": "BMW AG",
+      "model": "5 Series",
+      "generation": "F10",
+      "years": "2010–2017",
+      "bodyTypes": [
+        "Sedan",
+        "Touring (F11)"
+      ],
+      "engines": [
+        "2.0L Turbo I4 (N20)",
+        "3.0L I6 (N52/N55)",
+        "4.4L Twin-Turbo V8 (N63/S63)"
+      ],
+      "transmissions": [
+        "8-Speed ZF Automatic",
+        "6-Speed Manual",
+        "7-Speed M-DCT"
+      ],
+      "drivetrains": [
+        "RWD",
+        "xDrive AWD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "Diesel",
+        "Hybrid"
+      ],
+      "faceliftNotes": "2013 LCI introduced flatter bottom corona rings, extra lower bumper chrome accents, and standard xenon/adaptive LED optics.",
+      "visualCues": [
+        "Forward-leaning upright kidney grille separated slightly from headlights",
+        "Deep sculpted hood lines converging toward the BMW roundel",
+        "Strong horizontal shoulder line running directly through the door handles"
+      ],
+      "overview": "Sixth-generation 5 Series returning to classic, muscular proportions with an executive cabin layout.",
+      "popularityScore": 91
+    },
+    {
+      "id": "bmw-g60",
+      "brand": "BMW",
+      "manufacturer": "BMW AG",
+      "model": "5 Series",
+      "generation": "G60",
+      "years": "2023–Present",
+      "bodyTypes": [
+        "Sedan",
+        "Touring (G61)"
+      ],
+      "engines": [
+        "2.0L Mild-Hybrid I4",
+        "3.0L Mild-Hybrid I6",
+        "Dual-Motor EV (i5)"
+      ],
+      "transmissions": [
+        "8-Speed Steptronic",
+        "Single-Speed EV"
+      ],
+      "drivetrains": [
+        "RWD",
+        "xDrive AWD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "Diesel",
+        "Plug-in Hybrid",
+        "Electric"
+      ],
+      "faceliftNotes": "Current eighth-generation release.",
+      "visualCues": [
+        "Sharply angled vertical twin daytime-running LEDs",
+        "Optional Iconic Glow illuminated octagonal kidney grille surround",
+        "Flush door handles and embossed \"5\" numeral on the Hofmeister kink trim"
+      ],
+      "overview": "Eighth-generation 5 Series offering combustion, plug-in hybrid, and full-electric i5 powertrains on one unified platform.",
+      "popularityScore": 87
+    },
+    {
+      "id": "porsche-992",
+      "brand": "Porsche",
+      "manufacturer": "Dr. Ing. h.c. F. Porsche AG",
+      "model": "911",
+      "generation": "992",
+      "years": "2019–Present",
+      "bodyTypes": [
+        "Coupe",
+        "Cabriolet",
+        "Targa"
+      ],
+      "engines": [
+        "3.0L Twin-Turbo Flat-6",
+        "3.7L/3.8L Twin-Turbo Flat-6 (Turbo)",
+        "4.0L NA Flat-6 (GT3)"
+      ],
+      "transmissions": [
+        "8-Speed PDK",
+        "7-Speed / 6-Speed Manual"
+      ],
+      "drivetrains": [
+        "RWD",
+        "AWD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "T-Hybrid (992.2 GTS)"
+      ],
+      "faceliftNotes": "992.1 (2019–2024) has bumper-mounted slim DRLs; 992.2 (2024+) integrates all lighting functions inside the main matrix headlamps and adds vertical active cooling slats.",
+      "visualCues": [
+        "Recessed front trunk lid with straight horizontal leading edge (homage to classic G-series)",
+        "Full-width continuous rear LED light bar across wide haunches",
+        "Flush pop-out electronic door handles"
+      ],
+      "overview": "Eighth-generation Porsche 911 with universal wide-body fenders across Carrera and Turbo models.",
+      "imageUrl": "/src/assets/images/sample_porsche_992_1795805091487.jpg",
+      "popularityScore": 94
+    },
+    {
+      "id": "toyota-j300",
+      "brand": "Toyota",
+      "manufacturer": "Toyota Motor Corporation",
+      "model": "Land Cruiser",
+      "generation": "J300",
+      "years": "2021–Present",
+      "bodyTypes": [
+        "5-Door SUV"
+      ],
+      "engines": [
+        "3.5L Twin-Turbo V6 (V35A-FTS)",
+        "3.3L Twin-Turbo V6 Diesel (F33A-FTV)",
+        "4.0L V6"
+      ],
+      "transmissions": [
+        "10-Speed Direct Shift Automatic"
+      ],
+      "drivetrains": [
+        "Full-Time 4WD"
+      ],
+      "fuelTypes": [
+        "Petrol",
+        "Diesel"
+      ],
+      "faceliftNotes": "GR Sport trim features blacked-out mesh grille with bold \"TOYOTA\" lettering instead of chrome slats.",
+      "visualCues": [
+        "Deeply sculpted central hood valley for forward trail visibility",
+        "Massive horizontal chrome slatted grille (or TOYOTA wordmark on GR Sport)",
+        "Square-edged wheel arches and sleeker L-shaped LED headlights"
+      ],
+      "overview": "TNGA-F body-on-frame flagship off-roader shedding 200 kg over the J200 while adopting twin-turbo V6 power.",
+      "imageUrl": "/src/assets/images/sample_toyota_lc300_1795805092147.jpg",
+      "popularityScore": 93
+    },
+    {
+      "id": "chevrolet-malibu-xl",
+      "brand": "Chevrolet",
+      "manufacturer": "General Motors",
+      "model": "Malibu",
+      "generation": "9th Gen (XL)",
+      "years": "2016–2025",
+      "bodyTypes": [
+        "Sedan"
+      ],
+      "engines": [
+        "1.5L Turbo I4",
+        "2.0L Turbo I4",
+        "1.3L Turbo (Malibu XL)"
+      ],
+      "transmissions": [
+        "6-Speed Automatic",
+        "9-Speed Automatic",
+        "CVT"
+      ],
+      "drivetrains": [
+        "FWD"
+      ],
+      "fuelTypes": [
+        "Petrol"
+      ],
+      "faceliftNotes": "2019+ facelift enlarged the lower front grille opening and joined the dual-port grilles with a prominent chrome crossbar.",
+      "visualCues": [
+        "Dual-port Chevrolet bowtie grille with sculpted fastback roofline",
+        "Long sweeping body-side character line curving over rear wheel arch",
+        "Dual-element LED taillights on Premier / Redline trims"
+      ],
+      "overview": "One of the most widely recognized midsize executive sedans across Uzbekistan and global markets, prized for spacious cabin proportions and turbocharged efficiency.",
+      "popularityScore": 90
+    }
+  ],
+  "history": [
+    {
+      "id": "scan-a6dbf99d-3",
+      "analyzedAt": "2026-11-27T18:56:22.929Z",
+      "brand": "Porsche",
+      "model": "911",
+      "generation": "992",
+      "productionYear": "2019–2024",
+      "bodyType": "Kupe",
+      "color": "Oq",
+      "confidenceScore": 96,
+      "imageQuality": "good",
+      "result": {
+        "id": "scan-a6dbf99d-3",
+        "isVehicle": true,
+        "imageQuality": "good",
+        "visibilityWarning": null,
+        "manufacturer": "Porsche AG",
+        "brand": "Porsche",
+        "model": "911",
+        "generation": "992",
+        "productionYear": "2019–2024",
+        "bodyType": "Kupe",
+        "trim": "Unknown",
+        "engine": "Unknown",
+        "fuelType": "Unknown",
+        "transmission": "Unknown",
+        "drivetrain": "Unknown",
+        "color": "Oq",
+        "faceliftStatus": "Restaylingdan oldingi",
+        "confidenceScore": 96,
+        "designElements": [
+          "Kaputning old qismidagi to'g'ri chiziqli cheti (992 avlodiga xos belgi).",
+          "Kuzov bilan bir tekisda joylashgan yashirin eshik tutqichlari.",
+          "Old bamperdagi gorizontal havo kirish panjaralari va ingichka LED chiroqlar.",
+          "To'rt nuqtali LED kunduzgi chiroqlarga ega oval shakldagi old faralar.",
+          "Kengaytirilgan orqa qanotlar va klassik 911 tom chizig'i."
+        ],
+        "summary": "Ushbu avtomobil 992 avlodiga mansub Porsche 911 (992.1, restaylingdan oldingi versiya) ekanligi aniqlandi. Kaputning to'g'ri old qirrasi, eshik bilan bir tekisdagi tutqichlar hamda bamperdagi alohida ingichka LED chiroqlar uni 991 va yangi 992.2 avlodlaridan aniq ajratib turadi.",
+        "candidates": [
+          {
+            "brand": "Porsche",
+            "model": "911",
+            "generation": "992",
+            "yearRange": "2019–2024",
+            "confidence": 96,
+            "reasoning": "To'g'ri chiziqli kaput cheti, yashirin eshik tutqichlari va old bamperdagi gorizontal LED chiziqlar 992.1 avlodiga to'liq mos keladi."
+          },
+          {
+            "brand": "Porsche",
+            "model": "911",
+            "generation": "992.2",
+            "yearRange": "2024–hozirgi",
+            "confidence": 3,
+            "reasoning": "Umumiy kuzov proporsiyalari bir xil, biroq 992.2 versiyasida bamperdagi ingichka chiroqlar olib tashlangan va boshqacha havo kirish panjaralari qo'llanilgan."
+          },
+          {
+            "brand": "Porsche",
+            "model": "911",
+            "generation": "991",
+            "yearRange": "2011–2019",
+            "confidence": 1,
+            "reasoning": "Klassik 911 silueti o'xshash, ammo 991 avlodida kaput cheti egriroq va eshik tutqichlari an'anaviy tarzda tashqariga chiqib turadi."
+          }
+        ],
+        "catalogMatch": {
+          "id": "porsche-992",
+          "brand": "Porsche",
+          "manufacturer": "Dr. Ing. h.c. F. Porsche AG",
+          "model": "911",
+          "generation": "992",
+          "years": "2019–Present",
+          "bodyTypes": [
+            "Coupe",
+            "Cabriolet",
+            "Targa"
+          ],
+          "engines": [
+            "3.0L Twin-Turbo Flat-6",
+            "3.7L/3.8L Twin-Turbo Flat-6 (Turbo)",
+            "4.0L NA Flat-6 (GT3)"
+          ],
+          "transmissions": [
+            "8-Speed PDK",
+            "7-Speed / 6-Speed Manual"
+          ],
+          "drivetrains": [
+            "RWD",
+            "AWD"
+          ],
+          "fuelTypes": [
+            "Petrol",
+            "T-Hybrid (992.2 GTS)"
+          ],
+          "faceliftNotes": "992.1 (2019–2024) has bumper-mounted slim DRLs; 992.2 (2024+) integrates all lighting functions inside the main matrix headlamps and adds vertical active cooling slats.",
+          "visualCues": [
+            "Recessed front trunk lid with straight horizontal leading edge (homage to classic G-series)",
+            "Full-width continuous rear LED light bar across wide haunches",
+            "Flush pop-out electronic door handles"
+          ],
+          "overview": "Eighth-generation Porsche 911 with universal wide-body fenders across Carrera and Turbo models.",
+          "imageUrl": "/src/assets/images/sample_porsche_992_1795805091487.jpg",
+          "popularityScore": 94
+        },
+        "analyzedAt": "2026-11-27T18:56:22.929Z",
+        "latencyMs": 15754
+      }
+    },
+    {
+      "id": "scan-483346d2-f",
+      "analyzedAt": "2026-11-27T18:54:59.625Z",
+      "brand": "BMW",
+      "model": "5 Series",
+      "generation": "G30",
+      "productionYear": "2017–2020",
+      "bodyType": "Sedan",
+      "color": "To'q ko'k metallik",
+      "confidenceScore": 94,
+      "imageQuality": "good",
+      "result": {
+        "id": "scan-483346d2-f",
+        "isVehicle": true,
+        "imageQuality": "good",
+        "visibilityWarning": null,
+        "manufacturer": "BMW AG",
+        "brand": "BMW",
+        "model": "5 Series",
+        "generation": "G30",
+        "productionYear": "2017–2020",
+        "bodyType": "Sedan",
+        "trim": "M Sport",
+        "engine": "Unknown",
+        "fuelType": "Unknown",
+        "transmission": "Unknown",
+        "drivetrain": "Unknown",
+        "color": "To'q ko'k metallik",
+        "faceliftStatus": "Restylingdan oldingi",
+        "confidenceScore": 94,
+        "designElements": [
+          "Radiator panjarasiga tutashgan G30 avlodiga xos burchakli qo'shaloq LED kunduzgi chiroqlar (DRL)",
+          "Alohida xrom hoshiyali keng buyraksimon radiator panjarasi (restylingdan oldingi dizayn)",
+          "Katta havo kirish tirqishlariga ega M Sport old bamperi va markaziy radar datchigi",
+          "Old g'ildirak arkasi ortidagi havo chiqarish tirqishi (Air Breather) va qanotdagi M belgisi",
+          "Orqa ustundagi klassik Hofmeister burilishi va qora Shadowline oyna hoshiyasi",
+          "Ko'k rangli M Sport tormoz supportlari va ko'p spitsali BMW disklari"
+        ],
+        "summary": "Ushbu avtomobil 2017–2020-yillarda ishlab chiqarilgan restylingdan oldingi (pre-LCI) BMW 5 Series (G30) sedanidir. Uni radiator panjarasiga bevosita tutashgan burchakli qo'shaloq LED chiroqlari, alohida hoshiyali keng panjarasi va old qanot ortidagi havo chiqarish tirqishi orqali aniq identifikatsiya qilish mumkin. M Sport bamperi, Shadowline hoshiyasi va ko'k tormoz supportlari uning M Sport to'plamida ekanligini ko'rsatadi.",
+        "candidates": [
+          {
+            "brand": "BMW",
+            "model": "5 Series",
+            "generation": "G30",
+            "yearRange": "2017–2020",
+            "confidence": 94,
+            "reasoning": "Panjaraga tutashgan burchakli qo'shaloq LED DRL chiroqlari, alohida buyraksimon panjara hoshiyasi, yon havo tirqishi va M Sport bamperi 100% G30 pre-LCI modeliga mos keladi."
+          },
+          {
+            "brand": "BMW",
+            "model": "5 Series",
+            "generation": "G30",
+            "yearRange": "2020–2023",
+            "confidence": 4,
+            "reasoning": "Umumiy kuzov proporsiyalari bir xil bo'lsa-da, LCI (restyling) versiyasida L-simon DRL chiroqlari va birlashgan panjara hoshiyasi qo'llanilgan."
+          },
+          {
+            "brand": "BMW",
+            "model": "3 Series",
+            "generation": "G20",
+            "yearRange": "2019–2022",
+            "confidence": 2,
+            "reasoning": "Tashqi ko'rinishi zamonaviy BMW uslubida bo'lsa-da, G20 modelida faralarning pastki qismida o'yiq mavjud va kuzov o'lchamlari ixchamroq."
+          }
+        ],
+        "catalogMatch": {
+          "id": "bmw-g30",
+          "brand": "BMW",
+          "manufacturer": "BMW AG",
+          "model": "5 Series",
+          "generation": "G30",
+          "years": "2016–2023",
+          "bodyTypes": [
+            "Sedan",
+            "Touring (G31)"
+          ],
+          "engines": [
+            "2.0L Turbo I4 (B48)",
+            "3.0L Turbo I6 (B58)",
+            "4.4L Twin-Turbo V8 (N63/S63)"
+          ],
+          "transmissions": [
+            "8-Speed ZF Steptronic Automatic"
+          ],
+          "drivetrains": [
+            "RWD",
+            "xDrive AWD"
+          ],
+          "fuelTypes": [
+            "Petrol",
+            "Diesel",
+            "Plug-in Hybrid"
+          ],
+          "faceliftNotes": "Pre-LCI (2017–2020) has hexagonal halo DRLs; LCI Facelift (2020–2023) introduces sharper double L-shaped DRLs and wider joined kidney grille.",
+          "visualCues": [
+            "Double kidney grille seamlessly touching headlight inner edges",
+            "Iconic Hofmeister kink at the C-pillar with integrated fender air breather",
+            "Pre-LCI hexagonal angel-eye DRLs vs LCI slim double-L LED blades",
+            "L-shaped wraparound 3D LED taillights"
+          ],
+          "overview": "Seventh-generation 5 Series built on the CLAR carbon/aluminum-intensive architecture, revered for crisp steering balance and B58 inline-six refinement.",
+          "imageUrl": "/src/assets/images/sample_bmw_g30_1795805092035.jpg",
+          "popularityScore": 96
+        },
+        "analyzedAt": "2026-11-27T18:54:59.625Z",
+        "latencyMs": 15769
+      }
+    }
+  ],
+  "logs": [
+    {
+      "id": "log-c7996500",
+      "timestamp": "2026-11-27T18:56:22.929Z",
+      "status": "success",
+      "detectedLabel": "Porsche 911 (992)",
+      "confidence": 96,
+      "latencyMs": 15754,
+      "imageMime": "image/jpeg",
+      "imageSizeKb": 785
+    },
+    {
+      "id": "log-857aea46",
+      "timestamp": "2026-11-27T18:54:59.625Z",
+      "status": "success",
+      "detectedLabel": "BMW 5 Series (G30)",
+      "confidence": 94,
+      "latencyMs": 15769,
+      "imageMime": "image/jpeg",
+      "imageSizeKb": 800
+    },
+    {
+      "id": "log-6054fd13",
+      "timestamp": "2026-11-27T18:53:18.384Z",
+      "status": "error",
+      "detectedLabel": "Analysis Failed",
+      "confidence": 0,
+      "latencyMs": 1726,
+      "errorMessage": "{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}",
+      "imageMime": "image/jpeg",
+      "imageSizeKb": 0
+    },
+    {
+      "id": "log-2e0f2722",
+      "timestamp": "2026-11-27T18:52:31.254Z",
+      "status": "error",
+      "detectedLabel": "Analysis Failed",
+      "confidence": 0,
+      "latencyMs": 3615,
+      "errorMessage": "{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}",
+      "imageMime": "image/jpeg",
+      "imageSizeKb": 0
+    },
+    {
+      "id": "log-39adc5aa",
+      "timestamp": "2026-11-27T18:52:25.272Z",
+      "status": "success",
+      "detectedLabel": "Bugatti Tourbillon (1st Gen)",
+      "confidence": 98,
+      "latencyMs": 15245,
+      "imageMime": "image/jpeg",
+      "imageSizeKb": 22
+    },
+    {
+      "id": "log-2de9cfed",
+      "timestamp": "2026-11-27T18:52:02.971Z",
+      "status": "error",
+      "detectedLabel": "Analysis Failed",
+      "confidence": 0,
+      "latencyMs": 22955,
+      "errorMessage": "{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}",
+      "imageMime": "image/jpeg",
+      "imageSizeKb": 0
+    },
+    {
+      "id": "log-d8df2cc8",
+      "timestamp": "2026-11-27T18:51:28.823Z",
+      "status": "error",
+      "detectedLabel": "Analysis Failed",
+      "confidence": 0,
+      "latencyMs": 21102,
+      "errorMessage": "{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}",
+      "imageMime": "image/jpeg",
+      "imageSizeKb": 0
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "name": "Lead Administrator",
+      "email": "admin@car-ai.platform",
+      "role": "admin",
+      "status": "active",
+      "analysesCount": 42,
+      "lastActive": "2026-11-27T18:50:03.020Z"
+    },
+    {
+      "id": "usr-analyst-1",
+      "name": "Automotive Vision Specialist",
+      "email": "vision@car-ai.platform",
+      "role": "analyst",
+      "status": "active",
+      "analysesCount": 19,
+      "lastActive": "2026-11-27T14:50:03.021Z"
+    }
+  ],
+  "settings": {
+    "maxUploadMb": 8,
+    "allowedFormats": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "confidenceThreshold": 65,
+    "maintenanceMode": false,
+    "defaultLanguage": "uz"
+  },
+  "adminPasscodeHash": "42ff7ab6f6a03f26bca0d7a3e6a3ce9c:00a540f8a3cf7abe31cd00cacc4baf0f55c562fad8f8efff82bc76765392ea22e8ef0ba237b45c5482a4250c7c4f9feea13c5b33252f6cecbc3c2d010aa389cc"
+}
